@@ -25,7 +25,7 @@ export async function askClaude(
   }
 
   const response = await anthropic.messages.create({
-    model: opts.model ?? "claude-sonnet-4-5",
+    model: opts.model ?? "claude-sonnet-5-5",
     max_tokens: opts.maxTokens ?? 1000,
     system,
     messages,
